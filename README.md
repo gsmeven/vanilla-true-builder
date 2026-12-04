@@ -31,7 +31,7 @@
 
 <br>
 
-> [!IMPORTANT]
+> [!CAUTION]
 > **Project Archived (End-of-Life):** Following Riot Vanguard updates that prevented third-party asset loading via LTK, this project has been discontinued. This repository is preserved as an engineering showcase covering parallel binary asset pipelines (WAD/ritobin), hash-based incremental caching, in-memory bytecode synthesis, and AI-assisted auditing.
 
 ## 📖 Overview
