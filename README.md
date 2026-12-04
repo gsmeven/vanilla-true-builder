@@ -12,6 +12,7 @@
 [![Package](https://img.shields.io/badge/Output-.modpkg%20%7C%20.fantome-785a28?style=for-the-badge&logo=zip&logoColor=white)](https://github.com/LeagueToolkit)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-6F42C1.svg?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/gsmeven)
+![Status](https://img.shields.io/badge/Status-Archived%20%2F%20Discontinued-red?style=for-the-badge)
 
 [📖 Overview](#-overview) •
 [📌 Setup](#-setup) •
