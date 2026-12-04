@@ -28,7 +28,7 @@
 <img src="preview.jpg" alt="Vanilla True Builder" width="850px" style="border-radius: 8px; border: 1px solid #1a2530; box-shadow: 0 8px 24px rgba(0,0,0,0.6);" />
 
 </div>
-
+<br>
 > [!IMPORTANT]
 > **Project Archived (End-of-Life):** Following Riot Vanguard updates that prevented third-party asset loading via LTK, this project has been discontinued. This repository is preserved as an engineering showcase covering parallel binary asset pipelines (WAD/ritobin), hash-based incremental caching, in-memory bytecode synthesis, and AI-assisted auditing.
 
